@@ -2,11 +2,12 @@
  "summary": {
   "file": "prereg_rg_20261120T044023Z.jsonl",
   "n": 2,
-  "resolved": 1,
-  "open": 1,
-  "yes_so_far": 0,
-  "brier": 0.1275,
+  "resolved": 2,
+  "open": 0,
+  "yes_so_far": 1,
+  "brier": 0.0713,
   "brier_by_model": {
+   "ulak-core.rg.v1.km_recent60.shadow": 0.0151,
    "ulak-core.rg.v1.recent_ecdf": 0.1275
   }
  },
@@ -36,7 +37,7 @@
    "title": "TÜRK KIZILAY KANUNU",
    "status": "resolved",
    "outcome": 0,
-   "rg_date": null
+   "rg_date": "2026-11-28"
   },
   {
    "adopted": "2026-11-18",
@@ -62,8 +63,9 @@
    "qid": "90b65724a2345011",
    "statement_tr": "7598 sayılı \"TÜRK KIZILAY KANUNU\", TBMM Genel Kurulunda kabul edildiği 18.11.2026 tarihinden itibaren 14 gün içinde (02.12.2026 sonuna kadar) Resmî Gazete'de yayımlanacak mı?",
    "title": "TÜRK KIZILAY KANUNU",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "rg_date": "2026-11-28"
   }
  ]
 }

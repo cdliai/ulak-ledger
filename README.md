@@ -15,10 +15,10 @@ meeting?".
 3. Published forecast files are never edited. Withdrawn files stay public under
    `withdrawn/`, with the reason.
 
-## Status (updated 2026-12-04 05:05 UTC)
+## Status (updated 2026-12-05 05:05 UTC)
 
-- Forecasts registered: **15606** (official files only)
-- Resolved so far: **463**
+- Forecasts registered: **15947** (official files only)
+- Resolved so far: **512**
 
 | File | Forecasts | Resolved | Brier (resolved) |
 |---|---|---|---|
@@ -43,7 +43,7 @@ meeting?".
 | prereg_bills_20261102T043003Z.jsonl | 230 | 21 | 0.0724 |
 | prereg_bills_20261103T043003Z.jsonl | 237 | 21 | 0.0724 |
 | prereg_bills_20261104T043003Z.jsonl | 235 | 21 | 0.0724 |
-| prereg_bills_20261105T043003Z.jsonl | 244 | 2 | 0.6274 |
+| prereg_bills_20261105T043003Z.jsonl | 244 | 21 | 0.0724 |
 | prereg_bills_20261106T043003Z.jsonl | 244 | 2 | 0.6274 |
 | prereg_bills_20261107T043003Z.jsonl | 257 | 0 | — |
 | prereg_bills_20261108T043004Z.jsonl | 257 | 0 | — |
@@ -51,27 +51,28 @@ meeting?".
 | prereg_bills_20261110T043003Z.jsonl | 258 | 0 | — |
 | prereg_bills_20261111T043003Z.jsonl | 262 | 0 | — |
 | prereg_bills_20261112T043004Z.jsonl | 260 | 0 | — |
-| prereg_bills_20261113T043006Z.jsonl | 274 | 0 | — |
-| prereg_bills_20261114T043003Z.jsonl | 274 | 0 | — |
-| prereg_bills_20261115T043003Z.jsonl | 274 | 0 | — |
-| prereg_bills_20261116T043003Z.jsonl | 274 | 0 | — |
-| prereg_bills_20261117T043003Z.jsonl | 274 | 0 | — |
-| prereg_bills_20261118T043003Z.jsonl | 275 | 0 | — |
-| prereg_bills_20261119T043003Z.jsonl | 295 | 0 | — |
-| prereg_bills_20261120T043003Z.jsonl | 296 | 0 | — |
-| prereg_bills_20261121T043003Z.jsonl | 298 | 0 | — |
-| prereg_bills_20261122T043003Z.jsonl | 298 | 0 | — |
-| prereg_bills_20261123T043003Z.jsonl | 298 | 0 | — |
-| prereg_bills_20261124T043003Z.jsonl | 303 | 0 | — |
-| prereg_bills_20261126T043003Z.jsonl | 299 | 0 | — |
-| prereg_bills_20261127T043003Z.jsonl | 299 | 0 | — |
-| prereg_bills_20261128T043003Z.jsonl | 298 | 0 | — |
-| prereg_bills_20261129T043002Z.jsonl | 298 | 0 | — |
-| prereg_bills_20261130T043003Z.jsonl | 298 | 0 | — |
-| prereg_bills_20261201T043002Z.jsonl | 298 | 0 | — |
-| prereg_bills_20261202T043003Z.jsonl | 319 | 0 | — |
-| prereg_bills_20261203T043003Z.jsonl | 323 | 0 | — |
-| prereg_bills_20261204T043003Z.jsonl | 334 | 0 | — |
+| prereg_bills_20261113T043006Z.jsonl | 274 | 1 | 0.1165 |
+| prereg_bills_20261114T043003Z.jsonl | 274 | 1 | 0.1165 |
+| prereg_bills_20261115T043003Z.jsonl | 274 | 1 | 0.1165 |
+| prereg_bills_20261116T043003Z.jsonl | 274 | 1 | 0.1166 |
+| prereg_bills_20261117T043003Z.jsonl | 274 | 1 | 0.1166 |
+| prereg_bills_20261118T043003Z.jsonl | 275 | 1 | 0.1166 |
+| prereg_bills_20261119T043003Z.jsonl | 295 | 1 | 0.1166 |
+| prereg_bills_20261120T043003Z.jsonl | 296 | 1 | 0.1166 |
+| prereg_bills_20261121T043003Z.jsonl | 298 | 1 | 0.1166 |
+| prereg_bills_20261122T043003Z.jsonl | 298 | 1 | 0.1166 |
+| prereg_bills_20261123T043003Z.jsonl | 298 | 1 | 0.1166 |
+| prereg_bills_20261124T043003Z.jsonl | 303 | 1 | 0.1167 |
+| prereg_bills_20261126T043003Z.jsonl | 299 | 2 | 0.0832 |
+| prereg_bills_20261127T043003Z.jsonl | 299 | 2 | 0.0832 |
+| prereg_bills_20261128T043003Z.jsonl | 298 | 2 | 0.0832 |
+| prereg_bills_20261129T043002Z.jsonl | 298 | 2 | 0.0833 |
+| prereg_bills_20261130T043003Z.jsonl | 298 | 2 | 0.0833 |
+| prereg_bills_20261201T043002Z.jsonl | 298 | 2 | 0.0783 |
+| prereg_bills_20261202T043003Z.jsonl | 319 | 2 | 0.0783 |
+| prereg_bills_20261203T043003Z.jsonl | 323 | 2 | 0.0783 |
+| prereg_bills_20261204T043003Z.jsonl | 334 | 2 | 0.0783 |
+| prereg_bills_20261205T043003Z.jsonl | 339 | 0 | — |
 | prereg_cpi_20261018T085936Z.jsonl | 2 | 2 | 0.089 |
 | prereg_cpi_20261102T043607Z.jsonl | 2 | 2 | 0.0879 |
 | prereg_cpi_20261103T043606Z.jsonl | 2 | 2 | 0.0857 |
@@ -88,6 +89,7 @@ meeting?".
 | prereg_rg_20261023T044024Z.jsonl | 2 | 2 | 0.1997 |
 | prereg_rg_20261107T044024Z.jsonl | 2 | 2 | 0.1428 |
 | prereg_rg_20261120T044023Z.jsonl | 2 | 2 | 0.0713 |
+| prereg_rg_20261205T044024Z.jsonl | 2 | 0 | — |
 | prereg_tcmb_20261017T113447Z.jsonl | 2 | 2 | 0.3209 |
 
 ## Record format

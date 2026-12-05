@@ -55,6 +55,7 @@
 | [prereg_bills_20261202T043003Z.jsonl](forecasts/prereg_bills_20261202T043003Z.jsonl) | 2026-12-02 04:30 UTC | 319 | `31d086f8099c1117363ed0dc115a20e446d76534fe1573a1d5734cb275c5ffa5` | official |
 | [prereg_bills_20261203T043003Z.jsonl](forecasts/prereg_bills_20261203T043003Z.jsonl) | 2026-12-03 04:30 UTC | 323 | `6e59cc4341dfd9b9d804ace4f78754d9f8ab43bb3517a4b0e07965be92e82d96` | official |
 | [prereg_bills_20261204T043003Z.jsonl](forecasts/prereg_bills_20261204T043003Z.jsonl) | 2026-12-04 04:30 UTC | 334 | `131d4535dacd5e8b5d14bb095a665dd3669f8717dee99188988ea50ca3ff5eb7` | official |
+| [prereg_bills_20261205T043003Z.jsonl](forecasts/prereg_bills_20261205T043003Z.jsonl) | 2026-12-05 04:30 UTC | 339 | `4349102b36dd84a5c6c50ae4d1b620710db3848a12a231d719280c1e636436f2` | official |
 | [prereg_cpi_20261018T085936Z.jsonl](forecasts/prereg_cpi_20261018T085936Z.jsonl) | 2026-10-18 08:59 UTC | 2 | `f0d4943431960667ce931775d2ca2e7b8e6190c46f2c4d2bf450e65b96592d2c` | official |
 | [prereg_cpi_20261102T043607Z.jsonl](forecasts/prereg_cpi_20261102T043607Z.jsonl) | 2026-11-02 04:36 UTC | 2 | `4d02ada4e52336411588b65f0c04d546fd3f990907aa487bc8449ad1de69f963` | official |
 | [prereg_cpi_20261103T043606Z.jsonl](forecasts/prereg_cpi_20261103T043606Z.jsonl) | 2026-11-03 04:36 UTC | 2 | `5ecee2392ed34ca3d7de84d5cf68b006e89ccd971d312408714cc4f74db1e8d7` | official |
@@ -71,4 +72,5 @@
 | [prereg_rg_20261023T044024Z.jsonl](forecasts/prereg_rg_20261023T044024Z.jsonl) | 2026-10-23 04:40 UTC | 2 | `e5f5661231193e3da0c922520cbded82411993b647a4c207e4b412981f18d493` | official |
 | [prereg_rg_20261107T044024Z.jsonl](forecasts/prereg_rg_20261107T044024Z.jsonl) | 2026-11-07 04:40 UTC | 2 | `8a1c49937300c5e226270c016c50dac41fcc23b50f9e29a381df8a7bb5b89655` | official |
 | [prereg_rg_20261120T044023Z.jsonl](forecasts/prereg_rg_20261120T044023Z.jsonl) | 2026-11-20 04:40 UTC | 2 | `f72f5eab577c85fdd740c22d19bfc726d796a4bfc88f201cadabf4805247f583` | official |
+| [prereg_rg_20261205T044024Z.jsonl](forecasts/prereg_rg_20261205T044024Z.jsonl) | 2026-12-05 04:40 UTC | 2 | `1344db4a1b6985ba34848f7df339afea3de77957857fcc612d26e31b0ca6b4c7` | official |
 | [prereg_tcmb_20261017T113447Z.jsonl](forecasts/prereg_tcmb_20261017T113447Z.jsonl) | 2026-10-17 11:34 UTC | 2 | `27ca63210e88dcc6a76dce4ab9238a323e5101f54dfa8fb46c52e2e21616680a` | official |

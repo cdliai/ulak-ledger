@@ -2,9 +2,10 @@
  "summary": {
   "file": "prereg_bills_20261203T043003Z.jsonl",
   "n": 323,
-  "resolved": 0,
-  "open": 323,
-  "yes_so_far": 0
+  "resolved": 2,
+  "open": 321,
+  "yes_so_far": 2,
+  "brier": 0.0783
  },
  "items": [
   {
@@ -3728,8 +3729,8 @@
    "stage": "S1",
    "statement_tr": "\"Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun İle Bazı Kanunlarda Değişiklik Yapılmasına Dai\" 02.01.2027 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-12-03T04:30:00+00:00",
@@ -3742,8 +3743,8 @@
    "stage": "S1",
    "statement_tr": "\"Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun İle Bazı Kanunlarda Değişiklik Yapılmasına Dai\" 01.02.2027 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Yenilenebilir Enerji Kaynaklarının Elektrik Enerjisi Üretimi Amaçlı Kullanımına İlişkin Kanun İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-12-03T04:30:00+00:00",

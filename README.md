@@ -15,7 +15,7 @@ meeting?".
 3. Published forecast files are never edited. Withdrawn files stay public under
    `withdrawn/`, with the reason.
 
-## Status (updated 2026-12-05 05:05 UTC)
+## Status (updated 2026-12-05 11:10 UTC)
 
 - Forecasts registered: **15947** (official files only)
 - Resolved so far: **512**

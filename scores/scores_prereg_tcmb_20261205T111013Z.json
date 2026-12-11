@@ -2,9 +2,10 @@
  "summary": {
   "file": "prereg_tcmb_20261205T111013Z.jsonl",
   "n": 2,
-  "resolved": 0,
-  "open": 2,
-  "yes_so_far": 0
+  "resolved": 2,
+  "open": 0,
+  "yes_so_far": 0,
+  "brier": 0.3159
  },
  "items": [
   {
@@ -19,8 +20,9 @@
    "p": 0.7948,
    "qid": "0d2ba539c99d24a4",
    "statement_tr": "TCMB 10.12.2026 PPK toplantısında politika faizini indirecek mi?",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "decided_rate": 36.0
   },
   {
    "as_of": "2026-12-05T11:10:00+00:00",
@@ -34,8 +36,9 @@
    "p": 0.0114,
    "qid": "7baac56a7e46d682",
    "statement_tr": "TCMB 10.12.2026 PPK toplantısında politika faizini artıracak mı?",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "decided_rate": 36.0
   }
  ]
 }

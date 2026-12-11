@@ -2,9 +2,10 @@
  "summary": {
   "file": "prereg_bills_20261111T043003Z.jsonl",
   "n": 262,
-  "resolved": 0,
-  "open": 262,
-  "yes_so_far": 0
+  "resolved": 19,
+  "open": 243,
+  "yes_so_far": 0,
+  "brier": 0.014
  },
  "items": [
   {
@@ -1740,8 +1741,8 @@
    "stage": "S1",
    "statement_tr": "\"Türk Silahlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Türk Silahlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -1768,8 +1769,8 @@
    "stage": "S1",
    "statement_tr": "\"Türk Silahlı Kuvvetleri İç Hizmet Kanununda Değişiklik Yapılmasına Dair Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Türk Silahlı Kuvvetleri İç Hizmet Kanununda Değişiklik Yapılmasına Dair Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -1796,8 +1797,8 @@
    "stage": "S1",
    "statement_tr": "\"Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununda Değişiklik Yapılmasına Dair Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununda Değişiklik Yapılmasına Dair Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -1824,8 +1825,8 @@
    "stage": "S1",
    "statement_tr": "\"Bazı Kamu Personeline Tayın Bedeli Verilmesi Hakkındaki Kanunda Değişiklik Yapılmasına Dair Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Bazı Kamu Personeline Tayın Bedeli Verilmesi Hakkındaki Kanunda Değişiklik Yapılmasına Dair Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -1852,8 +1853,8 @@
    "stage": "S1",
    "statement_tr": "\"Emniyet Teşkilat Kanunu ile Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Emniyet Teşkilat Kanunu ile Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -1880,8 +1881,8 @@
    "stage": "S1",
    "statement_tr": "\"Türkiye Cumhuriyeti Emekli Sandığı Kanununda Değişiklik Yapılmasına Dair Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Türkiye Cumhuriyeti Emekli Sandığı Kanununda Değişiklik Yapılmasına Dair Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -1908,8 +1909,8 @@
    "stage": "S1",
    "statement_tr": "\"Jeotermal Kaynaklar ve Doğal Mineralli Sular Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Jeotermal Kaynaklar ve Doğal Mineralli Sular Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -1936,8 +1937,8 @@
    "stage": "S1",
    "statement_tr": "\"Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununda Değişiklik Yapılmasına Dair Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununda Değişiklik Yapılmasına Dair Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -1964,8 +1965,8 @@
    "stage": "S1",
    "statement_tr": "\"3065 Sayılı Katma Değer Vergisi Kanunu İle 4760 Sayılı Özel Tüketim Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "3065 Sayılı Katma Değer Vergisi Kanunu İle 4760 Sayılı Özel Tüketim Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -1992,8 +1993,8 @@
    "stage": "S1",
    "statement_tr": "\"3065 Sayılı Katma Değer Vergisi Kanunu İle 4760 Sayılı Özel Tüketim Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "3065 Sayılı Katma Değer Vergisi Kanunu İle 4760 Sayılı Özel Tüketim Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -2020,8 +2021,8 @@
    "stage": "S1",
    "statement_tr": "\"Ordu Yardımlaşma Kurumu Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Ordu Yardımlaşma Kurumu Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -2048,8 +2049,8 @@
    "stage": "S1",
    "statement_tr": "\"926 Sayılı Türk Silahlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına Dair Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "926 Sayılı Türk Silahlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına Dair Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -2076,8 +2077,8 @@
    "stage": "S1",
    "statement_tr": "\"926 Sayılı Türk Silâhlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "926 Sayılı Türk Silâhlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -2104,8 +2105,8 @@
    "stage": "S1",
    "statement_tr": "\"Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -2132,8 +2133,8 @@
    "stage": "S1",
    "statement_tr": "\"3269 Sayılı Uzman Erbaş Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "3269 Sayılı Uzman Erbaş Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -2160,8 +2161,8 @@
    "stage": "S1",
    "statement_tr": "\"926 Sayılı Türk Silahlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "926 Sayılı Türk Silahlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -2188,8 +2189,8 @@
    "stage": "S1",
    "statement_tr": "\"Bakanlık ile Bağdaşmayan İşler Hakkında Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Bakanlık ile Bağdaşmayan İşler Hakkında Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -2216,8 +2217,8 @@
    "stage": "S1",
    "statement_tr": "\"Maden Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Maden Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",
@@ -2384,8 +2385,8 @@
    "stage": "S1",
    "statement_tr": "\"Yabancı Dijital Konaklama Platformları Kanunu Teklifi\" 11.12.2026 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "Yabancı Dijital Konaklama Platformları Kanunu Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",

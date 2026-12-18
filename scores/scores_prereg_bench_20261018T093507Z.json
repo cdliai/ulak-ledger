@@ -2,19 +2,19 @@
  "summary": {
   "file": "prereg_bench_20261018T093507Z.jsonl",
   "n": 252,
-  "resolved": 30,
-  "open": 222,
+  "resolved": 42,
+  "open": 210,
   "yes_so_far": 12,
   "questions": 42,
   "brier_by_model": {
-   "anthropic/claude-haiku-5.5": 0.2169,
-   "anthropic/claude-opus-4.7": 0.1849,
-   "anthropic/claude-sonnet-5.5": 0.2355,
-   "cdli/ulak-1": 0.2038,
-   "deepseek/deepseek-v4.1-flash": 0.244,
-   "openai/gpt-6-sol": 0.1764
+   "anthropic/claude-haiku-5.5": 0.1554,
+   "anthropic/claude-opus-4.7": 0.1322,
+   "anthropic/claude-sonnet-5.5": 0.1683,
+   "cdli/ulak-1": 0.1456,
+   "deepseek/deepseek-v4.1-flash": 0.1754,
+   "openai/gpt-6-sol": 0.1261
   },
-  "brier_base_rate": 0.3342
+  "brier_base_rate": 0.2545
  },
  "items": [
   {
@@ -1663,8 +1663,8 @@
    "setting": "S-context",
    "statement_tr": "\"926 Sayılı Türk Silâhlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 17.12.2026 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1680,8 +1680,8 @@
    "setting": "S-context",
    "statement_tr": "\"926 Sayılı Türk Silâhlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 17.12.2026 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1697,8 +1697,8 @@
    "setting": "S-context",
    "statement_tr": "\"926 Sayılı Türk Silâhlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 17.12.2026 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1714,8 +1714,8 @@
    "setting": "S-context",
    "statement_tr": "\"926 Sayılı Türk Silâhlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 17.12.2026 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1731,8 +1731,8 @@
    "setting": "S-context",
    "statement_tr": "\"926 Sayılı Türk Silâhlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 17.12.2026 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1748,8 +1748,8 @@
    "setting": "S-context",
    "statement_tr": "\"926 Sayılı Türk Silâhlı Kuvvetleri Personel Kanununda Değişiklik Yapılmasına İlişkin Kanun Teklifi\" 17.12.2026 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1765,8 +1765,8 @@
    "setting": "S-context",
    "statement_tr": "\"3065 Sayılı Katma Değer Vergisi Kanunu İle 4760 Sayılı Özel Tüketim Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi\" 17.12.2026 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1782,8 +1782,8 @@
    "setting": "S-context",
    "statement_tr": "\"3065 Sayılı Katma Değer Vergisi Kanunu İle 4760 Sayılı Özel Tüketim Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi\" 17.12.2026 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1799,8 +1799,8 @@
    "setting": "S-context",
    "statement_tr": "\"3065 Sayılı Katma Değer Vergisi Kanunu İle 4760 Sayılı Özel Tüketim Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi\" 17.12.2026 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1816,8 +1816,8 @@
    "setting": "S-context",
    "statement_tr": "\"3065 Sayılı Katma Değer Vergisi Kanunu İle 4760 Sayılı Özel Tüketim Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi\" 17.12.2026 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1833,8 +1833,8 @@
    "setting": "S-context",
    "statement_tr": "\"3065 Sayılı Katma Değer Vergisi Kanunu İle 4760 Sayılı Özel Tüketim Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi\" 17.12.2026 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1850,8 +1850,8 @@
    "setting": "S-context",
    "statement_tr": "\"3065 Sayılı Katma Değer Vergisi Kanunu İle 4760 Sayılı Özel Tüketim Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun Teklifi\" 17.12.2026 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",

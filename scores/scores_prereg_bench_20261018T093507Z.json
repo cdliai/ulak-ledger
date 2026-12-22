@@ -2,19 +2,19 @@
  "summary": {
   "file": "prereg_bench_20261018T093507Z.jsonl",
   "n": 252,
-  "resolved": 42,
-  "open": 210,
-  "yes_so_far": 12,
+  "resolved": 48,
+  "open": 204,
+  "yes_so_far": 18,
   "questions": 42,
   "brier_by_model": {
-   "anthropic/claude-haiku-5.5": 0.1554,
-   "anthropic/claude-opus-4.7": 0.1322,
-   "anthropic/claude-sonnet-5.5": 0.1683,
-   "cdli/ulak-1": 0.1456,
-   "deepseek/deepseek-v4.1-flash": 0.1754,
-   "openai/gpt-6-sol": 0.1261
+   "anthropic/claude-haiku-5.5": 0.1361,
+   "anthropic/claude-opus-4.7": 0.1165,
+   "anthropic/claude-sonnet-5.5": 0.1473,
+   "cdli/ulak-1": 0.135,
+   "deepseek/deepseek-v4.1-flash": 0.276,
+   "openai/gpt-6-sol": 0.1103
   },
-  "brier_base_rate": 0.2545
+  "brier_base_rate": 0.3447
  },
  "items": [
   {
@@ -1051,8 +1051,8 @@
    "setting": "S-context",
    "statement_tr": "\"2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi\" 16.01.2027 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1068,8 +1068,8 @@
    "setting": "S-context",
    "statement_tr": "\"2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi\" 16.01.2027 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1085,8 +1085,8 @@
    "setting": "S-context",
    "statement_tr": "\"2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi\" 16.01.2027 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1102,8 +1102,8 @@
    "setting": "S-context",
    "statement_tr": "\"2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi\" 16.01.2027 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1119,8 +1119,8 @@
    "setting": "S-context",
    "statement_tr": "\"2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi\" 16.01.2027 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",
@@ -1136,8 +1136,8 @@
    "setting": "S-context",
    "statement_tr": "\"2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi\" 16.01.2027 tarihine kadar (bu tarih dahil) TBMM Genel Kurulunda kabul edilecek mi?",
    "task": "T1",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-10-18T08:58:00+00:00",

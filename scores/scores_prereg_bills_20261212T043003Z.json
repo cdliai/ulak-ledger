@@ -2,9 +2,10 @@
  "summary": {
   "file": "prereg_bills_20261212T043003Z.jsonl",
   "n": 306,
-  "resolved": 0,
-  "open": 306,
-  "yes_so_far": 0
+  "resolved": 4,
+  "open": 302,
+  "yes_so_far": 4,
+  "brier": 0.1304
  },
  "items": [
   {
@@ -18,8 +19,8 @@
    "stage": "S1",
    "statement_tr": "\"2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi\" 11.01.2027 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-12-12T04:30:00+00:00",
@@ -32,8 +33,8 @@
    "stage": "S1",
    "statement_tr": "\"2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi\" 10.02.2027 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-12-12T04:30:00+00:00",
@@ -1684,8 +1685,8 @@
    "stage": "S1",
    "statement_tr": "\"2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi\" 11.01.2027 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-12-12T04:30:00+00:00",
@@ -1698,8 +1699,8 @@
    "stage": "S1",
    "statement_tr": "\"2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi\" 10.02.2027 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-12-12T04:30:00+00:00",

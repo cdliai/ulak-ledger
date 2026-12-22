@@ -2,9 +2,14 @@
  "summary": {
   "file": "prereg_index_20261102T064606Z.jsonl",
   "n": 388,
-  "resolved": 0,
-  "open": 388,
-  "yes_so_far": 0
+  "resolved": 386,
+  "open": 2,
+  "yes_so_far": 170,
+  "brier": 0.0349,
+  "brier_by_model": {
+   "ulak-index-sim-v1": 0.0387,
+   "ulak-index-v0": 0.0225
+  }
  },
  "items": [
   {
@@ -23,8 +28,10 @@
    "rule_rank": 1,
    "statement_tr": "ASELS hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ASELS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -42,8 +49,10 @@
    "rule_rank": 2,
    "statement_tr": "THYAO hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "THYAO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -61,8 +70,10 @@
    "rule_rank": 3,
    "statement_tr": "AKBNK hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "AKBNK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -80,8 +91,10 @@
    "rule_rank": 4,
    "statement_tr": "TUPRS hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TUPRS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -99,8 +112,10 @@
    "rule_rank": 5,
    "statement_tr": "YKBNK hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "YKBNK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -118,8 +133,10 @@
    "rule_rank": 6,
    "statement_tr": "ISCTR hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ISCTR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -137,8 +154,10 @@
    "rule_rank": 7,
    "statement_tr": "KCHOL hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "KCHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -156,8 +175,10 @@
    "rule_rank": 8,
    "statement_tr": "EREGL hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "EREGL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -175,8 +196,10 @@
    "rule_rank": 9,
    "statement_tr": "ASTOR hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ASTOR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -194,8 +217,10 @@
    "rule_rank": 10,
    "statement_tr": "BIMAS hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "BIMAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -213,8 +238,10 @@
    "rule_rank": 11,
    "statement_tr": "GARAN hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "GARAN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -232,8 +259,10 @@
    "rule_rank": 12,
    "statement_tr": "SAHOL hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "SAHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -251,8 +280,10 @@
    "rule_rank": 13,
    "statement_tr": "SISE hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "SISE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -270,8 +301,10 @@
    "rule_rank": 14,
    "statement_tr": "TCELL hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TCELL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -289,8 +322,10 @@
    "rule_rank": 15,
    "statement_tr": "SASA hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "SASA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -308,8 +343,10 @@
    "rule_rank": 16,
    "statement_tr": "FROTO hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "FROTO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -327,8 +364,10 @@
    "rule_rank": 17,
    "statement_tr": "PGSUS hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "PGSUS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -346,8 +385,10 @@
    "rule_rank": 18,
    "statement_tr": "MGROS hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "MGROS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -365,8 +406,10 @@
    "rule_rank": 19,
    "statement_tr": "EKGYO hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "EKGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -384,8 +427,10 @@
    "rule_rank": 20,
    "statement_tr": "TRALT hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TRALT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -403,8 +448,10 @@
    "rule_rank": 21,
    "statement_tr": "GUBRF hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "GUBRF",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -422,8 +469,10 @@
    "rule_rank": 22,
    "statement_tr": "TOASO hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TOASO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -441,8 +490,10 @@
    "rule_rank": 23,
    "statement_tr": "ENKAI hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ENKAI",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -460,8 +511,10 @@
    "rule_rank": 24,
    "statement_tr": "TTKOM hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TTKOM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -479,8 +532,10 @@
    "rule_rank": 25,
    "statement_tr": "KRDMD hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "KRDMD",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -498,8 +553,10 @@
    "rule_rank": 26,
    "statement_tr": "AEFES hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "AEFES",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -517,8 +574,10 @@
    "rule_rank": 27,
    "statement_tr": "PETKM hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "PETKM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -536,8 +595,10 @@
    "rule_rank": 28,
    "statement_tr": "TAVHL hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TAVHL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -555,8 +616,10 @@
    "rule_rank": 29,
    "statement_tr": "TRMET hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TRMET",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -574,8 +637,10 @@
    "rule_rank": 30,
    "statement_tr": "VAKBN hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "VAKBN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -593,8 +658,10 @@
    "rule_rank": 31,
    "statement_tr": "TURSG hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TURSG",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -612,8 +679,10 @@
    "rule_rank": 32,
    "statement_tr": "AKSEN hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "AKSEN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -631,8 +700,10 @@
    "rule_rank": 33,
    "statement_tr": "BRSAN hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "BRSAN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -650,8 +721,10 @@
    "rule_rank": 34,
    "statement_tr": "ULKER hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ULKER",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -669,8 +742,10 @@
    "rule_rank": 35,
    "statement_tr": "HALKB hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "HALKB",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -688,8 +763,10 @@
    "rule_rank": 36,
    "statement_tr": "CCOLA hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "CCOLA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -707,8 +784,10 @@
    "rule_rank": 37,
    "statement_tr": "ENERY hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ENERY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -726,8 +805,10 @@
    "rule_rank": 38,
    "statement_tr": "OYAKC hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "OYAKC",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -745,8 +826,10 @@
    "rule_rank": 39,
    "statement_tr": "CIMSA hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "CIMSA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -764,8 +847,10 @@
    "rule_rank": 40,
    "statement_tr": "BTCIM hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "BTCIM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -783,8 +868,10 @@
    "rule_rank": 41,
    "statement_tr": "CWENE hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "CWENE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -802,8 +889,10 @@
    "rule_rank": 42,
    "statement_tr": "ENJSA hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ENJSA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -821,8 +910,10 @@
    "rule_rank": 43,
    "statement_tr": "ALARK hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ALARK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -840,8 +931,10 @@
    "rule_rank": 44,
    "statement_tr": "RGYAS hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "RGYAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -859,8 +952,10 @@
    "rule_rank": 45,
    "statement_tr": "CVKMD hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "CVKMD",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -878,8 +973,10 @@
    "rule_rank": 46,
    "statement_tr": "GLRMK hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "GLRMK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -897,8 +994,10 @@
    "rule_rank": 47,
    "statement_tr": "SOKM hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "SOKM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -916,8 +1015,10 @@
    "rule_rank": 48,
    "statement_tr": "ECILC hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ECILC",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -935,8 +1036,10 @@
    "rule_rank": 49,
    "statement_tr": "DOAS hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "DOAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -954,8 +1057,10 @@
    "rule_rank": 50,
    "statement_tr": "HEKTS hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "HEKTS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -973,8 +1078,10 @@
    "rule_rank": 51,
    "statement_tr": "TSKB hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TSKB",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -992,8 +1099,10 @@
    "rule_rank": 52,
    "statement_tr": "ISMEN hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ISMEN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1011,8 +1120,10 @@
    "rule_rank": 53,
    "statement_tr": "OTKAR hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "OTKAR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1030,8 +1141,10 @@
    "rule_rank": 54,
    "statement_tr": "MPARK hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "MPARK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1049,8 +1162,10 @@
    "rule_rank": 55,
    "statement_tr": "MAVI hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "MAVI",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1068,8 +1183,10 @@
    "rule_rank": 56,
    "statement_tr": "CANTE hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "CANTE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1087,8 +1204,10 @@
    "rule_rank": 57,
    "statement_tr": "ARCLK hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ARCLK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1106,8 +1225,10 @@
    "rule_rank": 58,
    "statement_tr": "TKFEN hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TKFEN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1125,8 +1246,10 @@
    "rule_rank": 59,
    "statement_tr": "DOHOL hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "DOHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1144,8 +1267,10 @@
    "rule_rank": 60,
    "statement_tr": "RYSAS hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "RYSAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1163,8 +1288,10 @@
    "rule_rank": 61,
    "statement_tr": "TRENJ hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TRENJ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1182,8 +1309,10 @@
    "rule_rank": 62,
    "statement_tr": "AKSA hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "AKSA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1201,8 +1330,10 @@
    "rule_rank": 63,
    "statement_tr": "AYGAZ hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "AYGAZ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1220,8 +1351,10 @@
    "rule_rank": 64,
    "statement_tr": "BERA hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "BERA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1239,8 +1372,10 @@
    "rule_rank": 65,
    "statement_tr": "ODAS hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ODAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1258,8 +1393,10 @@
    "rule_rank": 66,
    "statement_tr": "TABGD hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TABGD",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1277,8 +1414,10 @@
    "rule_rank": 67,
    "statement_tr": "FENER hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "FENER",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1296,8 +1435,10 @@
    "rule_rank": 68,
    "statement_tr": "AHGAZ hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "AHGAZ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1315,8 +1456,10 @@
    "rule_rank": 69,
    "statement_tr": "AKFYE hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "AKFYE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1334,8 +1477,10 @@
    "rule_rank": 70,
    "statement_tr": "KCAER hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "KCAER",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1353,8 +1498,10 @@
    "rule_rank": 71,
    "statement_tr": "TCKRC hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TCKRC",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1372,8 +1519,10 @@
    "rule_rank": 72,
    "statement_tr": "BRYAT hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "BRYAT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1391,8 +1540,10 @@
    "rule_rank": 73,
    "statement_tr": "ALTNY hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ALTNY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1410,8 +1561,10 @@
    "rule_rank": 74,
    "statement_tr": "ALBRK hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ALBRK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1429,8 +1582,10 @@
    "rule_rank": 75,
    "statement_tr": "PAHOL hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "PAHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1448,8 +1603,10 @@
    "rule_rank": 76,
    "statement_tr": "TUKAS hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TUKAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1467,8 +1624,10 @@
    "rule_rank": 77,
    "statement_tr": "AGHOL hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "AGHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1486,8 +1645,10 @@
    "rule_rank": 78,
    "statement_tr": "ZOREN hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ZOREN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1505,8 +1666,10 @@
    "rule_rank": 79,
    "statement_tr": "ECZYT hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ECZYT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1524,8 +1687,10 @@
    "rule_rank": 80,
    "statement_tr": "OBAMS hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "OBAMS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1543,8 +1708,10 @@
    "rule_rank": 81,
    "statement_tr": "ANSGR hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ANSGR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1562,8 +1729,10 @@
    "rule_rank": 82,
    "statement_tr": "EUREN hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "EUREN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1581,8 +1750,10 @@
    "rule_rank": 83,
    "statement_tr": "GRSEL hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "GRSEL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1600,8 +1771,10 @@
    "rule_rank": 84,
    "statement_tr": "ISDMR hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ISDMR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1619,8 +1792,10 @@
    "rule_rank": 85,
    "statement_tr": "BINHO hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "BINHO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1638,8 +1813,10 @@
    "rule_rank": 86,
    "statement_tr": "TRGYO hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "TRGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1657,8 +1834,10 @@
    "rule_rank": 87,
    "statement_tr": "KATMR hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "KATMR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1676,8 +1855,10 @@
    "rule_rank": 88,
    "statement_tr": "EGEEN hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "EGEEN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1695,8 +1876,10 @@
    "rule_rank": 89,
    "statement_tr": "ANHYT hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "ANHYT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1714,8 +1897,10 @@
    "rule_rank": 90,
    "statement_tr": "VESTL hissesi 2027'nin ilk endeks döneminde BIST 30'da olacak mı?",
    "ticker": "VESTL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1733,8 +1918,10 @@
    "rule_rank": 1,
    "statement_tr": "ASELS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ASELS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1752,8 +1939,10 @@
    "rule_rank": 2,
    "statement_tr": "THYAO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "THYAO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1771,8 +1960,10 @@
    "rule_rank": 3,
    "statement_tr": "AKBNK hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AKBNK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1790,8 +1981,10 @@
    "rule_rank": 4,
    "statement_tr": "TUPRS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TUPRS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1809,8 +2002,10 @@
    "rule_rank": 5,
    "statement_tr": "YKBNK hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "YKBNK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1828,8 +2023,10 @@
    "rule_rank": 6,
    "statement_tr": "ISCTR hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ISCTR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1847,8 +2044,10 @@
    "rule_rank": 7,
    "statement_tr": "KCHOL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "KCHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1866,8 +2065,10 @@
    "rule_rank": 8,
    "statement_tr": "EREGL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "EREGL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1885,8 +2086,10 @@
    "rule_rank": 9,
    "statement_tr": "ASTOR hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ASTOR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1904,8 +2107,10 @@
    "rule_rank": 10,
    "statement_tr": "BIMAS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "BIMAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1923,8 +2128,10 @@
    "rule_rank": 11,
    "statement_tr": "GARAN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "GARAN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1942,8 +2149,10 @@
    "rule_rank": 12,
    "statement_tr": "SAHOL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "SAHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1961,8 +2170,10 @@
    "rule_rank": 13,
    "statement_tr": "SISE hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "SISE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1980,8 +2191,10 @@
    "rule_rank": 14,
    "statement_tr": "TCELL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TCELL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -1999,8 +2212,10 @@
    "rule_rank": 15,
    "statement_tr": "SASA hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "SASA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2018,8 +2233,10 @@
    "rule_rank": 16,
    "statement_tr": "FROTO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "FROTO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2037,8 +2254,10 @@
    "rule_rank": 17,
    "statement_tr": "PGSUS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "PGSUS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2056,8 +2275,10 @@
    "rule_rank": 18,
    "statement_tr": "MGROS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "MGROS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2075,8 +2296,10 @@
    "rule_rank": 19,
    "statement_tr": "EKGYO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "EKGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2094,8 +2317,10 @@
    "rule_rank": 20,
    "statement_tr": "TRALT hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TRALT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2113,8 +2338,10 @@
    "rule_rank": 21,
    "statement_tr": "GUBRF hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "GUBRF",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2132,8 +2359,10 @@
    "rule_rank": 22,
    "statement_tr": "TOASO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TOASO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2151,8 +2380,10 @@
    "rule_rank": 23,
    "statement_tr": "ENKAI hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ENKAI",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2170,8 +2401,10 @@
    "rule_rank": 24,
    "statement_tr": "TTKOM hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TTKOM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2189,8 +2422,10 @@
    "rule_rank": 25,
    "statement_tr": "KRDMD hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "KRDMD",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2208,8 +2443,10 @@
    "rule_rank": 26,
    "statement_tr": "AEFES hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AEFES",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2227,8 +2464,10 @@
    "rule_rank": 27,
    "statement_tr": "PETKM hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "PETKM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2246,8 +2485,10 @@
    "rule_rank": 28,
    "statement_tr": "TAVHL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TAVHL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2265,8 +2506,10 @@
    "rule_rank": 29,
    "statement_tr": "TRMET hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TRMET",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2284,8 +2527,10 @@
    "rule_rank": 30,
    "statement_tr": "VAKBN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "VAKBN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2303,8 +2548,10 @@
    "rule_rank": 31,
    "statement_tr": "TURSG hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TURSG",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2322,8 +2569,10 @@
    "rule_rank": 32,
    "statement_tr": "AKSEN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AKSEN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2341,8 +2590,10 @@
    "rule_rank": 33,
    "statement_tr": "BRSAN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "BRSAN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2360,8 +2611,10 @@
    "rule_rank": 34,
    "statement_tr": "ULKER hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ULKER",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2379,8 +2632,10 @@
    "rule_rank": 35,
    "statement_tr": "HALKB hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "HALKB",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2398,8 +2653,10 @@
    "rule_rank": 36,
    "statement_tr": "CCOLA hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "CCOLA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2417,8 +2674,10 @@
    "rule_rank": 37,
    "statement_tr": "ENERY hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ENERY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2436,8 +2695,10 @@
    "rule_rank": 38,
    "statement_tr": "OYAKC hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "OYAKC",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2455,8 +2716,10 @@
    "rule_rank": 39,
    "statement_tr": "CIMSA hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "CIMSA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2474,8 +2737,10 @@
    "rule_rank": 40,
    "statement_tr": "BTCIM hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "BTCIM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2493,8 +2758,10 @@
    "rule_rank": 41,
    "statement_tr": "CWENE hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "CWENE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2512,8 +2779,10 @@
    "rule_rank": 42,
    "statement_tr": "ENJSA hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ENJSA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2531,8 +2800,10 @@
    "rule_rank": 43,
    "statement_tr": "ALARK hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ALARK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2550,8 +2821,10 @@
    "rule_rank": 44,
    "statement_tr": "RGYAS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "RGYAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2569,8 +2842,10 @@
    "rule_rank": 45,
    "statement_tr": "CVKMD hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "CVKMD",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2588,8 +2863,10 @@
    "rule_rank": 46,
    "statement_tr": "GLRMK hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "GLRMK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2607,8 +2884,10 @@
    "rule_rank": 47,
    "statement_tr": "SOKM hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "SOKM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2626,8 +2905,10 @@
    "rule_rank": 48,
    "statement_tr": "ECILC hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ECILC",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2645,8 +2926,10 @@
    "rule_rank": 49,
    "statement_tr": "DOAS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "DOAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2664,8 +2947,10 @@
    "rule_rank": 50,
    "statement_tr": "HEKTS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "HEKTS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2683,8 +2968,10 @@
    "rule_rank": 51,
    "statement_tr": "TSKB hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TSKB",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2702,8 +2989,10 @@
    "rule_rank": 52,
    "statement_tr": "ISMEN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ISMEN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2721,8 +3010,10 @@
    "rule_rank": 53,
    "statement_tr": "OTKAR hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "OTKAR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2740,8 +3031,10 @@
    "rule_rank": 54,
    "statement_tr": "MPARK hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "MPARK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2759,8 +3052,10 @@
    "rule_rank": 55,
    "statement_tr": "MAVI hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "MAVI",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2778,8 +3073,10 @@
    "rule_rank": 56,
    "statement_tr": "CANTE hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "CANTE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2797,8 +3094,10 @@
    "rule_rank": 57,
    "statement_tr": "ARCLK hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ARCLK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2816,8 +3115,10 @@
    "rule_rank": 58,
    "statement_tr": "TKFEN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TKFEN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2835,8 +3136,10 @@
    "rule_rank": 59,
    "statement_tr": "DOHOL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "DOHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2854,8 +3157,10 @@
    "rule_rank": 60,
    "statement_tr": "RYSAS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "RYSAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2873,8 +3178,10 @@
    "rule_rank": 61,
    "statement_tr": "TRENJ hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TRENJ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2892,8 +3199,10 @@
    "rule_rank": 62,
    "statement_tr": "AKSA hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AKSA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2911,8 +3220,10 @@
    "rule_rank": 63,
    "statement_tr": "AYGAZ hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AYGAZ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2930,8 +3241,10 @@
    "rule_rank": 64,
    "statement_tr": "BERA hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "BERA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2949,8 +3262,10 @@
    "rule_rank": 65,
    "statement_tr": "ODAS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ODAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2968,8 +3283,10 @@
    "rule_rank": 66,
    "statement_tr": "TABGD hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TABGD",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -2987,8 +3304,10 @@
    "rule_rank": 67,
    "statement_tr": "FENER hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "FENER",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3006,8 +3325,10 @@
    "rule_rank": 68,
    "statement_tr": "AHGAZ hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AHGAZ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3025,8 +3346,10 @@
    "rule_rank": 69,
    "statement_tr": "AKFYE hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AKFYE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3044,8 +3367,10 @@
    "rule_rank": 70,
    "statement_tr": "KCAER hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "KCAER",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3063,8 +3388,10 @@
    "rule_rank": 71,
    "statement_tr": "TCKRC hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TCKRC",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3082,8 +3409,10 @@
    "rule_rank": 72,
    "statement_tr": "BRYAT hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "BRYAT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3101,8 +3430,10 @@
    "rule_rank": 73,
    "statement_tr": "ALTNY hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ALTNY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3120,8 +3451,10 @@
    "rule_rank": 74,
    "statement_tr": "ALBRK hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ALBRK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3139,8 +3472,10 @@
    "rule_rank": 75,
    "statement_tr": "PAHOL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "PAHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3158,8 +3493,10 @@
    "rule_rank": 76,
    "statement_tr": "TUKAS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TUKAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3177,8 +3514,10 @@
    "rule_rank": 77,
    "statement_tr": "AGHOL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AGHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3196,8 +3535,10 @@
    "rule_rank": 78,
    "statement_tr": "ZOREN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ZOREN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3215,8 +3556,10 @@
    "rule_rank": 79,
    "statement_tr": "ECZYT hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ECZYT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3234,8 +3577,10 @@
    "rule_rank": 80,
    "statement_tr": "OBAMS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "OBAMS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3253,8 +3598,10 @@
    "rule_rank": 81,
    "statement_tr": "ANSGR hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ANSGR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3272,8 +3619,10 @@
    "rule_rank": 82,
    "statement_tr": "EUREN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "EUREN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3291,8 +3640,10 @@
    "rule_rank": 83,
    "statement_tr": "GRSEL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "GRSEL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3310,8 +3661,10 @@
    "rule_rank": 84,
    "statement_tr": "ISDMR hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ISDMR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3329,8 +3682,10 @@
    "rule_rank": 85,
    "statement_tr": "BINHO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "BINHO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3348,8 +3703,10 @@
    "rule_rank": 86,
    "statement_tr": "TRGYO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TRGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3367,8 +3724,10 @@
    "rule_rank": 87,
    "statement_tr": "KATMR hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "KATMR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3386,8 +3745,10 @@
    "rule_rank": 88,
    "statement_tr": "EGEEN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "EGEEN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3405,8 +3766,10 @@
    "rule_rank": 89,
    "statement_tr": "ANHYT hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ANHYT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3424,8 +3787,10 @@
    "rule_rank": 90,
    "statement_tr": "VESTL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "VESTL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3443,8 +3808,10 @@
    "rule_rank": 91,
    "statement_tr": "SNGYO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "SNGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3462,8 +3829,10 @@
    "rule_rank": 92,
    "statement_tr": "RYGYO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "RYGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3481,8 +3850,10 @@
    "rule_rank": 93,
    "statement_tr": "GWIND hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "GWIND",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3500,8 +3871,10 @@
    "rule_rank": 94,
    "statement_tr": "GLYHO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "GLYHO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3519,8 +3892,10 @@
    "rule_rank": 95,
    "statement_tr": "LMKDC hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "LMKDC",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3538,8 +3913,10 @@
    "rule_rank": 96,
    "statement_tr": "TTRAK hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TTRAK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3557,8 +3934,10 @@
    "rule_rank": 97,
    "statement_tr": "ENTRA hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ENTRA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3576,8 +3955,10 @@
    "rule_rank": 98,
    "statement_tr": "KARSN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "KARSN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3595,8 +3976,10 @@
    "rule_rank": 99,
    "statement_tr": "KORDS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "KORDS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3614,8 +3997,10 @@
    "rule_rank": 100,
    "statement_tr": "EGGUB hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "EGGUB",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3633,8 +4018,10 @@
    "rule_rank": 101,
    "statement_tr": "HLGYO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "HLGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3652,8 +4039,10 @@
    "rule_rank": 102,
    "statement_tr": "NTHOL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "NTHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3671,8 +4060,10 @@
    "rule_rank": 103,
    "statement_tr": "LILAK hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "LILAK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3690,8 +4081,10 @@
    "rule_rank": 104,
    "statement_tr": "AYDEM hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AYDEM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3709,8 +4102,10 @@
    "rule_rank": 105,
    "statement_tr": "KAYSE hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "KAYSE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3728,8 +4123,10 @@
    "rule_rank": 106,
    "statement_tr": "AKGRT hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AKGRT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3747,8 +4144,10 @@
    "rule_rank": 107,
    "statement_tr": "KLGYO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "KLGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3766,8 +4165,10 @@
    "rule_rank": 108,
    "statement_tr": "POLHO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "POLHO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3785,8 +4186,10 @@
    "rule_rank": 109,
    "statement_tr": "VAKFN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "VAKFN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3804,8 +4207,10 @@
    "rule_rank": 110,
    "statement_tr": "NTGAZ hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "NTGAZ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3823,8 +4228,10 @@
    "rule_rank": 111,
    "statement_tr": "INDES hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "INDES",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3842,8 +4249,10 @@
    "rule_rank": 112,
    "statement_tr": "TMSN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TMSN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3861,8 +4270,10 @@
    "rule_rank": 113,
    "statement_tr": "KLKIM hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "KLKIM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3880,8 +4291,10 @@
    "rule_rank": 114,
    "statement_tr": "TUREX hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TUREX",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3899,8 +4312,10 @@
    "rule_rank": 115,
    "statement_tr": "AKFGY hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AKFGY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3918,8 +4333,10 @@
    "rule_rank": 116,
    "statement_tr": "YYLGD hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "YYLGD",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3937,8 +4354,10 @@
    "rule_rank": 117,
    "statement_tr": "OZKGY hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "OZKGY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3956,8 +4375,10 @@
    "rule_rank": 118,
    "statement_tr": "MASFN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "MASFN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3975,8 +4396,10 @@
    "rule_rank": 119,
    "statement_tr": "AGESA hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AGESA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -3994,8 +4417,10 @@
    "rule_rank": 120,
    "statement_tr": "ISGYO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ISGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4013,8 +4438,10 @@
    "rule_rank": 121,
    "statement_tr": "KBORU hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "KBORU",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4032,8 +4459,10 @@
    "rule_rank": 122,
    "statement_tr": "VAKFA hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "VAKFA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4051,8 +4480,10 @@
    "rule_rank": 123,
    "statement_tr": "TRCAS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TRCAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4070,8 +4501,10 @@
    "rule_rank": 124,
    "statement_tr": "MOBTL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "MOBTL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4089,8 +4522,10 @@
    "rule_rank": 125,
    "statement_tr": "VKGYO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "VKGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4108,8 +4543,10 @@
    "rule_rank": 126,
    "statement_tr": "AVPGY hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AVPGY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4127,8 +4564,10 @@
    "rule_rank": 127,
    "statement_tr": "AAGYO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AAGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4146,8 +4585,10 @@
    "rule_rank": 128,
    "statement_tr": "EGPRO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "EGPRO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4165,8 +4606,10 @@
    "rule_rank": 129,
    "statement_tr": "DEVA hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "DEVA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4184,8 +4627,10 @@
    "rule_rank": 130,
    "statement_tr": "ARASE hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ARASE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4203,8 +4648,11 @@
    "rule_rank": 131,
    "statement_tr": "BESLR hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "BESLR",
-   "status": "open",
-   "outcome": null
+   "status": "review",
+   "outcome": null,
+   "adhoc_notices": [
+    "2026-12-04T09:09:46+00:00"
+   ]
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4222,8 +4670,10 @@
    "rule_rank": 132,
    "statement_tr": "YGGYO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "YGGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4241,8 +4691,10 @@
    "rule_rank": 133,
    "statement_tr": "GOZDE hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "GOZDE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4260,8 +4712,10 @@
    "rule_rank": 134,
    "statement_tr": "AKSGY hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AKSGY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4279,8 +4733,10 @@
    "rule_rank": 135,
    "statement_tr": "MOPAS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "MOPAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4298,8 +4754,10 @@
    "rule_rank": 136,
    "statement_tr": "ISFIN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ISFIN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4317,8 +4775,10 @@
    "rule_rank": 137,
    "statement_tr": "AKCNS hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "AKCNS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4336,8 +4796,10 @@
    "rule_rank": 138,
    "statement_tr": "BUCIM hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "BUCIM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4355,8 +4817,10 @@
    "rule_rank": 139,
    "statement_tr": "BOBET hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "BOBET",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4374,8 +4838,10 @@
    "rule_rank": 140,
    "statement_tr": "NUHCM hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "NUHCM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4393,8 +4859,10 @@
    "rule_rank": 141,
    "statement_tr": "TNZTP hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "TNZTP",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4412,8 +4880,10 @@
    "rule_rank": 142,
    "statement_tr": "ARSAN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ARSAN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4431,8 +4901,10 @@
    "rule_rank": 143,
    "statement_tr": "ASUZU hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ASUZU",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4450,8 +4922,10 @@
    "rule_rank": 144,
    "statement_tr": "KOPOL hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "KOPOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4469,8 +4943,10 @@
    "rule_rank": 145,
    "statement_tr": "PARSN hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "PARSN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4488,8 +4964,10 @@
    "rule_rank": 146,
    "statement_tr": "ATAKP hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "ATAKP",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4507,8 +4985,10 @@
    "rule_rank": 147,
    "statement_tr": "VAKKO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "VAKKO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4526,8 +5006,10 @@
    "rule_rank": 148,
    "statement_tr": "BASGZ hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "BASGZ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4545,8 +5027,10 @@
    "rule_rank": 149,
    "statement_tr": "INVEO hissesi 2027'nin ilk endeks döneminde BIST 50'de olacak mı?",
    "ticker": "INVEO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4564,8 +5048,10 @@
    "rule_rank": 1,
    "statement_tr": "ASELS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ASELS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4583,8 +5069,10 @@
    "rule_rank": 2,
    "statement_tr": "THYAO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "THYAO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4602,8 +5090,10 @@
    "rule_rank": 3,
    "statement_tr": "AKBNK hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AKBNK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4621,8 +5111,10 @@
    "rule_rank": 4,
    "statement_tr": "TUPRS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TUPRS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4640,8 +5132,10 @@
    "rule_rank": 5,
    "statement_tr": "YKBNK hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "YKBNK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4659,8 +5153,10 @@
    "rule_rank": 6,
    "statement_tr": "ISCTR hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ISCTR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4678,8 +5174,10 @@
    "rule_rank": 7,
    "statement_tr": "KCHOL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "KCHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4697,8 +5195,10 @@
    "rule_rank": 8,
    "statement_tr": "EREGL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "EREGL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4716,8 +5216,10 @@
    "rule_rank": 9,
    "statement_tr": "ASTOR hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ASTOR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4735,8 +5237,10 @@
    "rule_rank": 10,
    "statement_tr": "BIMAS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "BIMAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4754,8 +5258,10 @@
    "rule_rank": 11,
    "statement_tr": "GARAN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "GARAN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4773,8 +5279,10 @@
    "rule_rank": 12,
    "statement_tr": "SAHOL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "SAHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4792,8 +5300,10 @@
    "rule_rank": 13,
    "statement_tr": "SISE hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "SISE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4811,8 +5321,10 @@
    "rule_rank": 14,
    "statement_tr": "TCELL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TCELL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4830,8 +5342,10 @@
    "rule_rank": 15,
    "statement_tr": "SASA hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "SASA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4849,8 +5363,10 @@
    "rule_rank": 16,
    "statement_tr": "FROTO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "FROTO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4868,8 +5384,10 @@
    "rule_rank": 17,
    "statement_tr": "PGSUS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "PGSUS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4887,8 +5405,10 @@
    "rule_rank": 18,
    "statement_tr": "MGROS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "MGROS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4906,8 +5426,10 @@
    "rule_rank": 19,
    "statement_tr": "EKGYO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "EKGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4925,8 +5447,10 @@
    "rule_rank": 20,
    "statement_tr": "TRALT hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TRALT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4944,8 +5468,10 @@
    "rule_rank": 21,
    "statement_tr": "GUBRF hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "GUBRF",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4963,8 +5489,10 @@
    "rule_rank": 22,
    "statement_tr": "TOASO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TOASO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -4982,8 +5510,10 @@
    "rule_rank": 23,
    "statement_tr": "ENKAI hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ENKAI",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5001,8 +5531,10 @@
    "rule_rank": 24,
    "statement_tr": "TTKOM hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TTKOM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5020,8 +5552,10 @@
    "rule_rank": 25,
    "statement_tr": "KRDMD hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "KRDMD",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5039,8 +5573,10 @@
    "rule_rank": 26,
    "statement_tr": "AEFES hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AEFES",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5058,8 +5594,10 @@
    "rule_rank": 27,
    "statement_tr": "PETKM hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "PETKM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5077,8 +5615,10 @@
    "rule_rank": 28,
    "statement_tr": "TAVHL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TAVHL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5096,8 +5636,10 @@
    "rule_rank": 29,
    "statement_tr": "TRMET hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TRMET",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5115,8 +5657,10 @@
    "rule_rank": 30,
    "statement_tr": "VAKBN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "VAKBN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5134,8 +5678,10 @@
    "rule_rank": 31,
    "statement_tr": "TURSG hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TURSG",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5153,8 +5699,10 @@
    "rule_rank": 32,
    "statement_tr": "AKSEN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AKSEN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5172,8 +5720,10 @@
    "rule_rank": 33,
    "statement_tr": "BRSAN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "BRSAN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5191,8 +5741,10 @@
    "rule_rank": 34,
    "statement_tr": "ULKER hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ULKER",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5210,8 +5762,10 @@
    "rule_rank": 35,
    "statement_tr": "HALKB hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "HALKB",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5229,8 +5783,10 @@
    "rule_rank": 36,
    "statement_tr": "CCOLA hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "CCOLA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5248,8 +5804,10 @@
    "rule_rank": 37,
    "statement_tr": "ENERY hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ENERY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5267,8 +5825,10 @@
    "rule_rank": 38,
    "statement_tr": "OYAKC hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "OYAKC",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5286,8 +5846,10 @@
    "rule_rank": 39,
    "statement_tr": "CIMSA hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "CIMSA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5305,8 +5867,10 @@
    "rule_rank": 40,
    "statement_tr": "BTCIM hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "BTCIM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5324,8 +5888,10 @@
    "rule_rank": 41,
    "statement_tr": "CWENE hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "CWENE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5343,8 +5909,10 @@
    "rule_rank": 42,
    "statement_tr": "ENJSA hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ENJSA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5362,8 +5930,10 @@
    "rule_rank": 43,
    "statement_tr": "ALARK hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ALARK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5381,8 +5951,10 @@
    "rule_rank": 44,
    "statement_tr": "RGYAS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "RGYAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5400,8 +5972,10 @@
    "rule_rank": 45,
    "statement_tr": "CVKMD hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "CVKMD",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5419,8 +5993,10 @@
    "rule_rank": 46,
    "statement_tr": "GLRMK hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "GLRMK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5438,8 +6014,10 @@
    "rule_rank": 47,
    "statement_tr": "SOKM hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "SOKM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5457,8 +6035,10 @@
    "rule_rank": 48,
    "statement_tr": "ECILC hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ECILC",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5476,8 +6056,10 @@
    "rule_rank": 49,
    "statement_tr": "DOAS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "DOAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5495,8 +6077,10 @@
    "rule_rank": 50,
    "statement_tr": "HEKTS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "HEKTS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5514,8 +6098,10 @@
    "rule_rank": 51,
    "statement_tr": "TSKB hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TSKB",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5533,8 +6119,10 @@
    "rule_rank": 52,
    "statement_tr": "ISMEN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ISMEN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5552,8 +6140,10 @@
    "rule_rank": 53,
    "statement_tr": "OTKAR hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "OTKAR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5571,8 +6161,10 @@
    "rule_rank": 54,
    "statement_tr": "MPARK hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "MPARK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5590,8 +6182,10 @@
    "rule_rank": 55,
    "statement_tr": "MAVI hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "MAVI",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5609,8 +6203,10 @@
    "rule_rank": 56,
    "statement_tr": "CANTE hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "CANTE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5628,8 +6224,10 @@
    "rule_rank": 57,
    "statement_tr": "ARCLK hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ARCLK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5647,8 +6245,10 @@
    "rule_rank": 58,
    "statement_tr": "TKFEN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TKFEN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5666,8 +6266,10 @@
    "rule_rank": 59,
    "statement_tr": "DOHOL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "DOHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5685,8 +6287,10 @@
    "rule_rank": 60,
    "statement_tr": "RYSAS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "RYSAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5704,8 +6308,10 @@
    "rule_rank": 61,
    "statement_tr": "TRENJ hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TRENJ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5723,8 +6329,10 @@
    "rule_rank": 62,
    "statement_tr": "AKSA hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AKSA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5742,8 +6350,10 @@
    "rule_rank": 63,
    "statement_tr": "AYGAZ hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AYGAZ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5761,8 +6371,10 @@
    "rule_rank": 64,
    "statement_tr": "BERA hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "BERA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5780,8 +6392,10 @@
    "rule_rank": 65,
    "statement_tr": "ODAS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ODAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5799,8 +6413,10 @@
    "rule_rank": 66,
    "statement_tr": "TABGD hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TABGD",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5818,8 +6434,10 @@
    "rule_rank": 67,
    "statement_tr": "FENER hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "FENER",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5837,8 +6455,10 @@
    "rule_rank": 68,
    "statement_tr": "AHGAZ hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AHGAZ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5856,8 +6476,10 @@
    "rule_rank": 69,
    "statement_tr": "AKFYE hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AKFYE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5875,8 +6497,10 @@
    "rule_rank": 70,
    "statement_tr": "KCAER hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "KCAER",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5894,8 +6518,10 @@
    "rule_rank": 71,
    "statement_tr": "TCKRC hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TCKRC",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5913,8 +6539,10 @@
    "rule_rank": 72,
    "statement_tr": "BRYAT hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "BRYAT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5932,8 +6560,10 @@
    "rule_rank": 73,
    "statement_tr": "ALTNY hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ALTNY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5951,8 +6581,10 @@
    "rule_rank": 74,
    "statement_tr": "ALBRK hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ALBRK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5970,8 +6602,10 @@
    "rule_rank": 75,
    "statement_tr": "PAHOL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "PAHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -5989,8 +6623,10 @@
    "rule_rank": 76,
    "statement_tr": "TUKAS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TUKAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6008,8 +6644,10 @@
    "rule_rank": 77,
    "statement_tr": "AGHOL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AGHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6027,8 +6665,10 @@
    "rule_rank": 78,
    "statement_tr": "ZOREN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ZOREN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6046,8 +6686,10 @@
    "rule_rank": 79,
    "statement_tr": "ECZYT hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ECZYT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6065,8 +6707,10 @@
    "rule_rank": 80,
    "statement_tr": "OBAMS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "OBAMS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6084,8 +6728,10 @@
    "rule_rank": 81,
    "statement_tr": "ANSGR hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ANSGR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6103,8 +6749,10 @@
    "rule_rank": 82,
    "statement_tr": "EUREN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "EUREN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6122,8 +6770,10 @@
    "rule_rank": 83,
    "statement_tr": "GRSEL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "GRSEL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6141,8 +6791,10 @@
    "rule_rank": 84,
    "statement_tr": "ISDMR hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ISDMR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6160,8 +6812,10 @@
    "rule_rank": 85,
    "statement_tr": "BINHO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "BINHO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6179,8 +6833,10 @@
    "rule_rank": 86,
    "statement_tr": "TRGYO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TRGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6198,8 +6854,10 @@
    "rule_rank": 87,
    "statement_tr": "KATMR hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "KATMR",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6217,8 +6875,10 @@
    "rule_rank": 88,
    "statement_tr": "EGEEN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "EGEEN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6236,8 +6896,10 @@
    "rule_rank": 89,
    "statement_tr": "ANHYT hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ANHYT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6255,8 +6917,10 @@
    "rule_rank": 90,
    "statement_tr": "VESTL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "VESTL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6274,8 +6938,10 @@
    "rule_rank": 91,
    "statement_tr": "SNGYO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "SNGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6293,8 +6959,10 @@
    "rule_rank": 92,
    "statement_tr": "RYGYO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "RYGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6312,8 +6980,10 @@
    "rule_rank": 93,
    "statement_tr": "GWIND hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "GWIND",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6331,8 +7001,10 @@
    "rule_rank": 94,
    "statement_tr": "GLYHO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "GLYHO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6350,8 +7022,10 @@
    "rule_rank": 95,
    "statement_tr": "LMKDC hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "LMKDC",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6369,8 +7043,10 @@
    "rule_rank": 96,
    "statement_tr": "TTRAK hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TTRAK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6388,8 +7064,10 @@
    "rule_rank": 97,
    "statement_tr": "ENTRA hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ENTRA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6407,8 +7085,10 @@
    "rule_rank": 98,
    "statement_tr": "KARSN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "KARSN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6426,8 +7106,10 @@
    "rule_rank": 99,
    "statement_tr": "KORDS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "KORDS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6445,8 +7127,10 @@
    "rule_rank": 100,
    "statement_tr": "EGGUB hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "EGGUB",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6464,8 +7148,10 @@
    "rule_rank": 101,
    "statement_tr": "HLGYO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "HLGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6483,8 +7169,10 @@
    "rule_rank": 102,
    "statement_tr": "NTHOL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "NTHOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6502,8 +7190,10 @@
    "rule_rank": 103,
    "statement_tr": "LILAK hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "LILAK",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6521,8 +7211,10 @@
    "rule_rank": 104,
    "statement_tr": "AYDEM hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AYDEM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6540,8 +7232,10 @@
    "rule_rank": 105,
    "statement_tr": "KAYSE hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "KAYSE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6559,8 +7253,10 @@
    "rule_rank": 106,
    "statement_tr": "AKGRT hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AKGRT",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6578,8 +7274,10 @@
    "rule_rank": 107,
    "statement_tr": "KLGYO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "KLGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6597,8 +7295,10 @@
    "rule_rank": 108,
    "statement_tr": "POLHO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "POLHO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6616,8 +7316,10 @@
    "rule_rank": 109,
    "statement_tr": "VAKFN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "VAKFN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6635,8 +7337,10 @@
    "rule_rank": 110,
    "statement_tr": "NTGAZ hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "NTGAZ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6654,8 +7358,10 @@
    "rule_rank": 111,
    "statement_tr": "INDES hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "INDES",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6673,8 +7379,10 @@
    "rule_rank": 112,
    "statement_tr": "TMSN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TMSN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6692,8 +7400,10 @@
    "rule_rank": 113,
    "statement_tr": "KLKIM hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "KLKIM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6711,8 +7421,10 @@
    "rule_rank": 114,
    "statement_tr": "TUREX hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TUREX",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6730,8 +7442,10 @@
    "rule_rank": 115,
    "statement_tr": "AKFGY hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AKFGY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6749,8 +7463,10 @@
    "rule_rank": 116,
    "statement_tr": "YYLGD hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "YYLGD",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6768,8 +7484,10 @@
    "rule_rank": 117,
    "statement_tr": "OZKGY hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "OZKGY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6787,8 +7505,10 @@
    "rule_rank": 118,
    "statement_tr": "MASFN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "MASFN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6806,8 +7526,10 @@
    "rule_rank": 119,
    "statement_tr": "AGESA hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AGESA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6825,8 +7547,10 @@
    "rule_rank": 120,
    "statement_tr": "ISGYO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ISGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6844,8 +7568,10 @@
    "rule_rank": 121,
    "statement_tr": "KBORU hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "KBORU",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6863,8 +7589,10 @@
    "rule_rank": 122,
    "statement_tr": "VAKFA hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "VAKFA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6882,8 +7610,10 @@
    "rule_rank": 123,
    "statement_tr": "TRCAS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TRCAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6901,8 +7631,10 @@
    "rule_rank": 124,
    "statement_tr": "MOBTL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "MOBTL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6920,8 +7652,10 @@
    "rule_rank": 125,
    "statement_tr": "VKGYO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "VKGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6939,8 +7673,10 @@
    "rule_rank": 126,
    "statement_tr": "AVPGY hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AVPGY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6958,8 +7694,10 @@
    "rule_rank": 127,
    "statement_tr": "AAGYO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AAGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6977,8 +7715,10 @@
    "rule_rank": 128,
    "statement_tr": "EGPRO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "EGPRO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -6996,8 +7736,10 @@
    "rule_rank": 129,
    "statement_tr": "DEVA hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "DEVA",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7015,8 +7757,10 @@
    "rule_rank": 130,
    "statement_tr": "ARASE hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ARASE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7034,8 +7778,11 @@
    "rule_rank": 131,
    "statement_tr": "BESLR hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "BESLR",
-   "status": "open",
-   "outcome": null
+   "status": "review",
+   "outcome": null,
+   "adhoc_notices": [
+    "2026-12-04T09:09:46+00:00"
+   ]
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7053,8 +7800,10 @@
    "rule_rank": 132,
    "statement_tr": "YGGYO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "YGGYO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7072,8 +7821,10 @@
    "rule_rank": 133,
    "statement_tr": "GOZDE hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "GOZDE",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7091,8 +7842,10 @@
    "rule_rank": 134,
    "statement_tr": "AKSGY hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AKSGY",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7110,8 +7863,10 @@
    "rule_rank": 135,
    "statement_tr": "MOPAS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "MOPAS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7129,8 +7884,10 @@
    "rule_rank": 136,
    "statement_tr": "ISFIN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ISFIN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7148,8 +7905,10 @@
    "rule_rank": 137,
    "statement_tr": "AKCNS hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "AKCNS",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7167,8 +7926,10 @@
    "rule_rank": 138,
    "statement_tr": "BUCIM hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "BUCIM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7186,8 +7947,10 @@
    "rule_rank": 139,
    "statement_tr": "BOBET hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "BOBET",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7205,8 +7968,10 @@
    "rule_rank": 140,
    "statement_tr": "NUHCM hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "NUHCM",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7224,8 +7989,10 @@
    "rule_rank": 141,
    "statement_tr": "TNZTP hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "TNZTP",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7243,8 +8010,10 @@
    "rule_rank": 142,
    "statement_tr": "ARSAN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ARSAN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7262,8 +8031,10 @@
    "rule_rank": 143,
    "statement_tr": "ASUZU hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ASUZU",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7281,8 +8052,10 @@
    "rule_rank": 144,
    "statement_tr": "KOPOL hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "KOPOL",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7300,8 +8073,10 @@
    "rule_rank": 145,
    "statement_tr": "PARSN hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "PARSN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7319,8 +8094,10 @@
    "rule_rank": 146,
    "statement_tr": "ATAKP hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "ATAKP",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7338,8 +8115,10 @@
    "rule_rank": 147,
    "statement_tr": "VAKKO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "VAKKO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7357,8 +8136,10 @@
    "rule_rank": 148,
    "statement_tr": "BASGZ hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "BASGZ",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   },
   {
    "as_of": "2026-11-02T06:00:00+00:00",
@@ -7376,8 +8157,10 @@
    "rule_rank": 149,
    "statement_tr": "INVEO hissesi 2027'nin ilk endeks döneminde BIST 100'de olacak mı?",
    "ticker": "INVEO",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "notice_published_at": "2026-12-18T21:13:59Z",
+   "notice_url": "https://www.kap.org.tr/tr/Bildirim/1713970"
   }
  ]
 }

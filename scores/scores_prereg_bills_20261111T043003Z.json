@@ -2,10 +2,10 @@
  "summary": {
   "file": "prereg_bills_20261111T043003Z.jsonl",
   "n": 262,
-  "resolved": 19,
-  "open": 243,
-  "yes_so_far": 0,
-  "brier": 0.014
+  "resolved": 20,
+  "open": 242,
+  "yes_so_far": 1,
+  "brier": 0.0161
  },
  "items": [
   {
@@ -2511,8 +2511,8 @@
    "stage": "S0",
    "statement_tr": "\"2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi\" 09.02.2027 tarihine kadar TBMM Genel Kurulunda kabul edilecek mi?",
    "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 1
   },
   {
    "as_of": "2026-11-11T04:30:00+00:00",

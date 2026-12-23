@@ -73,6 +73,7 @@
 | [prereg_bills_20261220T043003Z.jsonl](forecasts/prereg_bills_20261220T043003Z.jsonl) | 2026-12-20 04:30 UTC | 308 | `55e3c951c2bbcddd1d12c3e3d8f66c752ee8dfbfe51b03c7fdd07316d97d13df` | official |
 | [prereg_bills_20261221T043003Z.jsonl](forecasts/prereg_bills_20261221T043003Z.jsonl) | 2026-12-21 04:30 UTC | 308 | `dfb64456c4c2308e1e947d3f9f80ba23098ec527a7fdc3141963ca8b633f61d2` | official |
 | [prereg_bills_20261222T043003Z.jsonl](forecasts/prereg_bills_20261222T043003Z.jsonl) | 2026-12-22 04:30 UTC | 322 | `a05e9c08167e97c263e0828db709e655735082597e6fe32287c68d960cdbceb3` | official |
+| [prereg_bills_20261223T043004Z.jsonl](forecasts/prereg_bills_20261223T043004Z.jsonl) | 2026-12-23 04:30 UTC | 324 | `a90b7811cc34539783a2d75d2097e1108f630ef216d3bafb2be577ecbd9f3c51` | official |
 | [prereg_cpi_20261018T085936Z.jsonl](forecasts/prereg_cpi_20261018T085936Z.jsonl) | 2026-10-18 08:59 UTC | 2 | `f0d4943431960667ce931775d2ca2e7b8e6190c46f2c4d2bf450e65b96592d2c` | official |
 | [prereg_cpi_20261102T043607Z.jsonl](forecasts/prereg_cpi_20261102T043607Z.jsonl) | 2026-11-02 04:36 UTC | 2 | `4d02ada4e52336411588b65f0c04d546fd3f990907aa487bc8449ad1de69f963` | official |
 | [prereg_cpi_20261103T043606Z.jsonl](forecasts/prereg_cpi_20261103T043606Z.jsonl) | 2026-11-03 04:36 UTC | 2 | `5ecee2392ed34ca3d7de84d5cf68b006e89ccd971d312408714cc4f74db1e8d7` | official |

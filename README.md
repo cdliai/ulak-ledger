@@ -15,10 +15,10 @@ meeting?".
 3. Published forecast files are never edited. Withdrawn files stay public under
    `withdrawn/`, with the reason.
 
-## Status (updated 2026-12-23 05:05 UTC)
+## Status (updated 2026-12-24 05:05 UTC)
 
-- Forecasts registered: **22309** (official files only)
-- Resolved so far: **4645**
+- Forecasts registered: **22619** (official files only)
+- Resolved so far: **4684**
 
 | File | Forecasts | Resolved | Brier (resolved) |
 |---|---|---|---|
@@ -32,7 +32,7 @@ meeting?".
 | prereg_bills_20261022T043003Z.jsonl | 217 | 42 | 0.0421 |
 | prereg_bills_20261023T043003Z.jsonl | 216 | 40 | 0.0398 |
 | prereg_bills_20261024T043003Z.jsonl | 217 | 40 | 0.0398 |
-| prereg_bills_20261025T043003Z.jsonl | 217 | 21 | 0.0603 |
+| prereg_bills_20261025T043003Z.jsonl | 217 | 40 | 0.0398 |
 | prereg_bills_20261026T043003Z.jsonl | 217 | 21 | 0.0603 |
 | prereg_bills_20261027T043003Z.jsonl | 217 | 21 | 0.0603 |
 | prereg_bills_20261028T043004Z.jsonl | 222 | 21 | 0.0603 |
@@ -62,7 +62,7 @@ meeting?".
 | prereg_bills_20261121T043003Z.jsonl | 298 | 22 | 0.02 |
 | prereg_bills_20261122T043003Z.jsonl | 298 | 22 | 0.02 |
 | prereg_bills_20261123T043003Z.jsonl | 298 | 22 | 0.02 |
-| prereg_bills_20261124T043003Z.jsonl | 303 | 2 | 0.087 |
+| prereg_bills_20261124T043003Z.jsonl | 303 | 22 | 0.02 |
 | prereg_bills_20261126T043003Z.jsonl | 299 | 3 | 0.0746 |
 | prereg_bills_20261127T043003Z.jsonl | 299 | 3 | 0.0746 |
 | prereg_bills_20261128T043003Z.jsonl | 298 | 3 | 0.0746 |
@@ -91,6 +91,7 @@ meeting?".
 | prereg_bills_20261221T043003Z.jsonl | 308 | 4 | 0.1306 |
 | prereg_bills_20261222T043003Z.jsonl | 322 | 0 | — |
 | prereg_bills_20261223T043004Z.jsonl | 324 | 0 | — |
+| prereg_bills_20261224T043006Z.jsonl | 310 | 0 | — |
 | prereg_cpi_20261018T085936Z.jsonl | 2 | 2 | 0.089 |
 | prereg_cpi_20261102T043607Z.jsonl | 2 | 2 | 0.0879 |
 | prereg_cpi_20261103T043606Z.jsonl | 2 | 2 | 0.0857 |

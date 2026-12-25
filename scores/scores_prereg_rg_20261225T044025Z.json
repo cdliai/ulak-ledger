@@ -1,0 +1,64 @@
+{
+ "summary": {
+  "file": "prereg_rg_20261225T044025Z.jsonl",
+  "n": 2,
+  "resolved": 0,
+  "open": 2,
+  "yes_so_far": 0
+ },
+ "items": [
+  {
+   "adopted": "2026-12-23",
+   "as_of": "2026-12-25T04:40:00+00:00",
+   "deadline": "2026-12-30T20:59:59+00:00",
+   "family": "law.rg_within_7d",
+   "horizon_days": 7,
+   "inputs": {
+    "age_days_at_as_of": 2,
+    "conditioned_on_lag_ge_days": 2,
+    "hist_ecdf_7": 0.5,
+    "ref_median_lag": 7.5,
+    "ref_n": 30,
+    "same_type_ref": true,
+    "tbmm_observed_at": "2026-12-24T16:21:42+00:00"
+   },
+   "law_number": "7602",
+   "law_type": "intl",
+   "model_id": "ulak-core.rg.v1.recent_ecdf",
+   "p": 0.5,
+   "page_url": "https://www.tbmm.gov.tr/Yasama/Kanun/F296C9AD-6A1E-4C29-BE48-019D43C50688",
+   "qid": "5a334f62bbe3af34",
+   "statement_tr": "7602 sayılı \"TÜRK DEVLETLERİ TEŞKİLATI SİVİL KORUMA MEKANİZMASININ KURULMASINA İLİŞKİN ANLAŞMANIN ONAYLANMASININ UYGUN BULUNDUĞUNA DAİR KANUN\", TBMM Genel Kurulunda kabul edildiği 23.12.2026 tarihinden itibaren 7 gün içinde (30.12.2026 sonuna kadar) Resmî Gazete'de yayımlanacak mı?",
+   "title": "TÜRK DEVLETLERİ TEŞKİLATI SİVİL KORUMA MEKANİZMASININ KURULMASINA İLİŞKİN ANLAŞMANIN ONAYLANMASININ UYGUN BULUNDUĞUNA DAİR KANUN",
+   "status": "open",
+   "outcome": null
+  },
+  {
+   "adopted": "2026-12-23",
+   "as_of": "2026-12-25T04:40:00+00:00",
+   "deadline": "2027-01-06T20:59:59+00:00",
+   "family": "law.rg_within_14d",
+   "horizon_days": 14,
+   "inputs": {
+    "age_days_at_as_of": 2,
+    "conditioned_on_lag_ge_days": 2,
+    "km_cdf_14": 0.9667,
+    "km_censored": 0,
+    "km_events": 60,
+    "km_n": 60,
+    "same_type_ref": true,
+    "tbmm_observed_at": "2026-12-24T16:21:42+00:00"
+   },
+   "law_number": "7602",
+   "law_type": "intl",
+   "model_id": "ulak-core.rg.v1.km_recent60.shadow",
+   "p": 0.9667,
+   "page_url": "https://www.tbmm.gov.tr/Yasama/Kanun/F296C9AD-6A1E-4C29-BE48-019D43C50688",
+   "qid": "7b2b710166fb0726",
+   "statement_tr": "7602 sayılı \"TÜRK DEVLETLERİ TEŞKİLATI SİVİL KORUMA MEKANİZMASININ KURULMASINA İLİŞKİN ANLAŞMANIN ONAYLANMASININ UYGUN BULUNDUĞUNA DAİR KANUN\", TBMM Genel Kurulunda kabul edildiği 23.12.2026 tarihinden itibaren 14 gün içinde (06.01.2027 sonuna kadar) Resmî Gazete'de yayımlanacak mı?",
+   "title": "TÜRK DEVLETLERİ TEŞKİLATI SİVİL KORUMA MEKANİZMASININ KURULMASINA İLİŞKİN ANLAŞMANIN ONAYLANMASININ UYGUN BULUNDUĞUNA DAİR KANUN",
+   "status": "open",
+   "outcome": null
+  }
+ ]
+}

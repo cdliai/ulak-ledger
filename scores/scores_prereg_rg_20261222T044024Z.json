@@ -2,9 +2,13 @@
  "summary": {
   "file": "prereg_rg_20261222T044024Z.jsonl",
   "n": 4,
-  "resolved": 0,
-  "open": 4,
-  "yes_so_far": 0
+  "resolved": 2,
+  "open": 2,
+  "yes_so_far": 0,
+  "brier": 0.0278,
+  "brier_by_model": {
+   "ulak-core.rg.v1.recent_ecdf": 0.0278
+  }
  },
  "items": [
   {
@@ -30,8 +34,9 @@
    "qid": "53fdfd9596ad413f",
    "statement_tr": "7601 sayılı \"2025 YILI MERKEZİ YÖNETİM KESİN HESAP KANUNU\", TBMM Genel Kurulunda kabul edildiği 21.12.2026 tarihinden itibaren 7 gün içinde (28.12.2026 sonuna kadar) Resmî Gazete'de yayımlanacak mı?",
    "title": "2025 YILI MERKEZİ YÖNETİM KESİN HESAP KANUNU",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "rg_date": null
   },
   {
    "adopted": "2026-12-21",
@@ -83,8 +88,9 @@
    "qid": "e85c1ff1d556bfe0",
    "statement_tr": "7600 sayılı \"2027 YILI MERKEZİ YÖNETİM BÜTÇE KANUNU\", TBMM Genel Kurulunda kabul edildiği 21.12.2026 tarihinden itibaren 7 gün içinde (28.12.2026 sonuna kadar) Resmî Gazete'de yayımlanacak mı?",
    "title": "2027 YILI MERKEZİ YÖNETİM BÜTÇE KANUNU",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "rg_date": null
   },
   {
    "adopted": "2026-12-21",

@@ -1,0 +1,113 @@
+{
+ "summary": {
+  "file": "prereg_cpi_20270102T043607Z.jsonl",
+  "n": 2,
+  "resolved": 0,
+  "open": 2,
+  "yes_so_far": 0
+ },
+ "items": [
+  {
+   "as_of": "2027-01-02T04:35:00+00:00",
+   "deadline": "2027-01-04T07:05:00+00:00",
+   "family": "cpi.above_consensus",
+   "inputs": {
+    "consensus": 0.79,
+    "consensus_available_at": "2026-12-11T07:00:00+00:00",
+    "consensus_mapping_check": {
+     "corr": 0.814,
+     "mae_pp": 0.667,
+     "n": 187
+    },
+    "consensus_series": "tcmb.survey.cpi_m_current",
+    "consensus_survey_key": "2026-12",
+    "model": {
+     "benzin_chg": 3.2258,
+     "consensus": 0.79,
+     "divergences": 0,
+     "draws": 4000,
+     "fit_cut": "2026-03-01T00:00:00+00:00",
+     "fit_first_ref": "2011-03",
+     "fit_last_ref": "2026-01",
+     "fit_releases": 177,
+     "fuel_chg": -1.244,
+     "fuel_usd_window": "2026-12 average of values visible at as_of vs the 2026-12 − 1 month average",
+     "ito_avail": 0.0,
+     "ito_gap": 0.0,
+     "ito_mom": null,
+     "january": 0.0,
+     "last_release_ref": "2026-11",
+     "log_scale": -0.9226,
+     "mean_surprise_12": 0.1875,
+     "motorin_chg": -5.7137,
+     "pos_share_12": 0.5833,
+     "prev_surprise": 0.02,
+     "seed": 2026,
+     "train_question_lead_hours": 48.0,
+     "usd_chg": 1.8243
+    }
+   },
+   "model_id": "ulak-core.cpi.v1.bayes_studentt",
+   "p": 0.4485,
+   "qid": "778a4e33e84bd086",
+   "ref_period": "2026-12",
+   "release": "2027-01-04T07:00:00+00:00",
+   "stage": "early",
+   "statement_tr": "TÜİK'in 04.01.2027 tarihinde (saat 10:00) açıklayacağı Aralık 2026 aylık TÜFE değişimi, TCMB Piyasa Katılımcıları Anketi beklentisi olan %0,79 düzeyinin üzerinde mi gelecek?",
+   "threshold_pp": 0.0,
+   "status": "open",
+   "outcome": null
+  },
+  {
+   "as_of": "2027-01-02T04:35:00+00:00",
+   "deadline": "2027-01-04T07:05:00+00:00",
+   "family": "cpi.above_consensus_0.5pp",
+   "inputs": {
+    "consensus": 0.79,
+    "consensus_available_at": "2026-12-11T07:00:00+00:00",
+    "consensus_mapping_check": {
+     "corr": 0.814,
+     "mae_pp": 0.667,
+     "n": 187
+    },
+    "consensus_series": "tcmb.survey.cpi_m_current",
+    "consensus_survey_key": "2026-12",
+    "model": {
+     "benzin_chg": 3.2258,
+     "consensus": 0.79,
+     "divergences": 0,
+     "draws": 4000,
+     "fit_cut": "2026-03-01T00:00:00+00:00",
+     "fit_first_ref": "2011-03",
+     "fit_last_ref": "2026-01",
+     "fit_releases": 177,
+     "fuel_chg": -1.244,
+     "fuel_usd_window": "2026-12 average of values visible at as_of vs the 2026-12 − 1 month average",
+     "ito_avail": 0.0,
+     "ito_gap": 0.0,
+     "ito_mom": null,
+     "january": 0.0,
+     "last_release_ref": "2026-11",
+     "log_scale": -0.9226,
+     "mean_surprise_12": 0.1875,
+     "motorin_chg": -5.7137,
+     "pos_share_12": 0.5833,
+     "prev_surprise": 0.02,
+     "seed": 2026,
+     "train_question_lead_hours": 48.0,
+     "usd_chg": 1.8243
+    }
+   },
+   "model_id": "ulak-core.cpi.v1.bayes_studentt",
+   "p": 0.1308,
+   "qid": "b903f6d25e879690",
+   "ref_period": "2026-12",
+   "release": "2027-01-04T07:00:00+00:00",
+   "stage": "early",
+   "statement_tr": "TÜİK'in 04.01.2027 tarihinde (saat 10:00) açıklayacağı Aralık 2026 aylık TÜFE değişimi, TCMB Piyasa Katılımcıları Anketi beklentisinin (%0,79) 0,5 puandan fazla üzerinde, yani %1,29 düzeyinin üzerinde mi gelecek?",
+   "threshold_pp": 0.5,
+   "status": "open",
+   "outcome": null
+  }
+ ]
+}

@@ -2,9 +2,13 @@
  "summary": {
   "file": "prereg_rg_20261225T044025Z.jsonl",
   "n": 2,
-  "resolved": 0,
-  "open": 2,
-  "yes_so_far": 0
+  "resolved": 1,
+  "open": 1,
+  "yes_so_far": 0,
+  "brier": 0.25,
+  "brier_by_model": {
+   "ulak-core.rg.v1.recent_ecdf": 0.25
+  }
  },
  "items": [
   {
@@ -30,8 +34,9 @@
    "qid": "5a334f62bbe3af34",
    "statement_tr": "7602 sayılı \"TÜRK DEVLETLERİ TEŞKİLATI SİVİL KORUMA MEKANİZMASININ KURULMASINA İLİŞKİN ANLAŞMANIN ONAYLANMASININ UYGUN BULUNDUĞUNA DAİR KANUN\", TBMM Genel Kurulunda kabul edildiği 23.12.2026 tarihinden itibaren 7 gün içinde (30.12.2026 sonuna kadar) Resmî Gazete'de yayımlanacak mı?",
    "title": "TÜRK DEVLETLERİ TEŞKİLATI SİVİL KORUMA MEKANİZMASININ KURULMASINA İLİŞKİN ANLAŞMANIN ONAYLANMASININ UYGUN BULUNDUĞUNA DAİR KANUN",
-   "status": "open",
-   "outcome": null
+   "status": "resolved",
+   "outcome": 0,
+   "rg_date": null
   },
   {
    "adopted": "2026-12-23",

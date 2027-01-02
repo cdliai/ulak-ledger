@@ -15,10 +15,10 @@ meeting?".
 3. Published forecast files are never edited. Withdrawn files stay public under
    `withdrawn/`, with the reason.
 
-## Status (updated 2027-01-01 05:05 UTC)
+## Status (updated 2027-01-02 05:05 UTC)
 
-- Forecasts registered: **25154** (official files only)
-- Resolved so far: **4985**
+- Forecasts registered: **25455** (official files only)
+- Resolved so far: **5026**
 
 | File | Forecasts | Resolved | Brier (resolved) |
 |---|---|---|---|
@@ -41,7 +41,7 @@ meeting?".
 | prereg_bills_20261031T043003Z.jsonl | 230 | 41 | 0.0468 |
 | prereg_bills_20261101T043003Z.jsonl | 230 | 41 | 0.0467 |
 | prereg_bills_20261102T043003Z.jsonl | 230 | 41 | 0.0467 |
-| prereg_bills_20261103T043003Z.jsonl | 237 | 22 | 0.0717 |
+| prereg_bills_20261103T043003Z.jsonl | 237 | 41 | 0.0467 |
 | prereg_bills_20261104T043003Z.jsonl | 235 | 22 | 0.0717 |
 | prereg_bills_20261105T043003Z.jsonl | 244 | 22 | 0.0717 |
 | prereg_bills_20261106T043003Z.jsonl | 244 | 22 | 0.0717 |
@@ -70,7 +70,7 @@ meeting?".
 | prereg_bills_20261130T043003Z.jsonl | 298 | 24 | 0.0204 |
 | prereg_bills_20261201T043002Z.jsonl | 298 | 24 | 0.0203 |
 | prereg_bills_20261202T043003Z.jsonl | 319 | 24 | 0.0203 |
-| prereg_bills_20261203T043003Z.jsonl | 323 | 3 | 0.0701 |
+| prereg_bills_20261203T043003Z.jsonl | 323 | 24 | 0.0203 |
 | prereg_bills_20261204T043003Z.jsonl | 334 | 3 | 0.0701 |
 | prereg_bills_20261205T043003Z.jsonl | 339 | 4 | 0.1303 |
 | prereg_bills_20261206T043003Z.jsonl | 339 | 4 | 0.1303 |
@@ -100,12 +100,14 @@ meeting?".
 | prereg_bills_20261230T043003Z.jsonl | 319 | 0 | — |
 | prereg_bills_20261231T043003Z.jsonl | 321 | 0 | — |
 | prereg_bills_20270101T043003Z.jsonl | 324 | 0 | — |
+| prereg_bills_20270102T043004Z.jsonl | 299 | 0 | — |
 | prereg_cpi_20261018T085936Z.jsonl | 2 | 2 | 0.089 |
 | prereg_cpi_20261102T043607Z.jsonl | 2 | 2 | 0.0879 |
 | prereg_cpi_20261103T043606Z.jsonl | 2 | 2 | 0.0857 |
 | prereg_cpi_20261116T043608Z.jsonl | 2 | 2 | 0.1624 |
 | prereg_cpi_20261202T043607Z.jsonl | 2 | 2 | 0.2568 |
 | prereg_cpi_20261203T043607Z.jsonl | 2 | 2 | 0.302 |
+| prereg_cpi_20270102T043607Z.jsonl | 2 | 0 | — |
 | prereg_index_20261019T065540Z.jsonl | 386 | 384 | 0.0354 |
 | prereg_index_20261026T065301Z.jsonl | 388 | 386 | 0.035 |
 | prereg_index_20261102T064606Z.jsonl | 388 | 386 | 0.0349 |
@@ -120,7 +122,7 @@ meeting?".
 | prereg_rg_20261120T044023Z.jsonl | 2 | 2 | 0.0713 |
 | prereg_rg_20261205T044024Z.jsonl | 2 | 2 | 0.2142 |
 | prereg_rg_20261222T044024Z.jsonl | 4 | 2 | 0.0278 |
-| prereg_rg_20261225T044025Z.jsonl | 2 | 0 | — |
+| prereg_rg_20261225T044025Z.jsonl | 2 | 1 | 0.25 |
 | prereg_tcmb_20261017T113447Z.jsonl | 2 | 2 | 0.3209 |
 | prereg_tcmb_20261205T111013Z.jsonl | 2 | 2 | 0.3159 |
 
